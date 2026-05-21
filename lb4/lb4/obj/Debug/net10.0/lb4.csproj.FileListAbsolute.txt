@@ -1,0 +1,14 @@
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\bin\Debug\net10.0\lb4.exe
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\bin\Debug\net10.0\lb4.deps.json
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\bin\Debug\net10.0\lb4.runtimeconfig.json
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\bin\Debug\net10.0\lb4.dll
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\bin\Debug\net10.0\lb4.pdb
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\lb4.GeneratedMSBuildEditorConfig.editorconfig
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\lb4.AssemblyInfoInputs.cache
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\lb4.AssemblyInfo.cs
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\lb4.csproj.CoreCompileInputs.cache
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\lb4.dll
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\refint\lb4.dll
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\lb4.pdb
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\lb4.genruntimeconfig.cache
+C:\фіхня\навч\2 курс\палка\тспп\lb4\lb4\obj\Debug\net10.0\ref\lb4.dll
